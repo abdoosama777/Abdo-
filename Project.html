@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoGame - Gamified Campus Sustainability</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">
+                    <img src="RePlay Logo.png" alt="RePlay Logo">
+                    <span>ُEco<span>Game</span></span>
+                </a>
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#leaderboard">Leaderboard</a>
+                <a href="#rewards">Rewards</a>
+                <a href="#about">About</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn btn-outline">Log In</button>
+                <button class="btn btn-primary">Scan QR</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">AI-Powered Recycling</span>
+                <h1>Turn Campus Waste into <span>Rewards!</span></h1>
+                <p>Think one plastic bottle doesn't make a difference? Join the challenge, compete with other faculties, and gain points for a greener campus.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large">Start Playing Now</button>
+                    
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>12,450+</h3>
+                        <p>Items Recycled</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>3,200</h3>
+                        <p>Active Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>85,000</h3>
+                        <p>Points Earned</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="RePlay Logo.png" alt="RePlay Sustainability">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Leaderboard Section -->
+    <section id="leaderboard" class="leaderboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Faculties <span>Leaderboard</span></h2>
+                <p>See which faculty is leading the sustainability challenge this week!</p>
+            </div>
+
+            <div class="leaderboard-grid">
+                <div class="leaderboard-card rank-1">
+                    <div class="faculty-info">
+                        <h3>Faculty of Health Sciences</h3>
+                        <p class="points">24,500 <span>Points</span></p>
+                    </div>
+                    <div class="badge-rank gold">🏆 #1</div>
+                </div>
+
+                <div class="leaderboard-card rank-2">
+                    <div class="faculty-info">
+                        <h3>Faculty of Industrial Tech</h3>
+                        <p class="points">19,200 <span>Points</span></p>
+                    </div>
+                    <div class="badge-rank silver">🥈 #2</div>
+                </div>
+
+                <div class="leaderboard-card rank-3">
+                    <div class="faculty-info">
+                        <h3>Faculty of Energy Tech</h3>
+                        <p class="points">15,800 <span>Points</span></p>
+                    </div>
+                    <div class="badge-rank bronze">🥉 #3</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Rewards Store Section -->
+    <section id="rewards" class="rewards-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Campus <span>Rewards Store</span></h2>
+                <p>Redeem your earned recycling points for amazing campus perks and gifts!</p>
+            </div>
+
+            <div class="rewards-grid">
+                <div class="reward-card">
+                    <div class="reward-icon-box">☕</div>
+                    <div class="reward-content">
+                        <h3>Free Cafeteria Coffee</h3>
+                        <p>Enjoy a hot cup of coffee at the university main cafeteria.</p>
+                        <div class="reward-footer">
+                            <span class="points-badge">500 Points</span>
+                            <button class="btn btn-primary btn-sm">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-card">
+                    <div class="reward-icon-box">🎫</div>
+                    <div class="reward-content">
+                        <h3>Library Printing Pass</h3>
+                        <p>Get 50 free pages printed at the central university library.</p>
+                        <div class="reward-footer">
+                            <span class="points-badge">800 Points</span>
+                            <button class="btn btn-primary btn-sm">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-card">
+                    <div class="reward-icon-box">🌟</div>
+                    <div class="reward-content">
+                        <h3>Green Champion Badge</h3>
+                        <p>Exclusive digital certificate and special rank on campus profile.</p>
+                        <div class="reward-footer">
+                            <span class="points-badge">1,200 Points</span>
+                            <button class="btn btn-primary btn-sm">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. How It Works / AI Section -->
+     <section id="about" class="how-it-works-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>How <span>Eco Game</span> Works</h2>
+                <p>Simple 3-step process powered by Artificial Intelligence</p>
+
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">📸</div>
+                    <h3>Scan Waste</h3>
+                    <p>Use your camera to let our YOLO AI detect plastic, paper, or metal items instantly.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">📲</div>
+                    <h3>Scan Bin QR</h3>
+                    <p>Scan the QR code on the nearest smart campus bin to drop your item.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">🎁</div>
+                    <h3>Earn Rewards</h3>
+                    <p>Get instant points added to your profile and boost your faculty's rank!</p>
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- Footer -->
+      <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <a href="#home">
+                        <img src="RePlay Logo.png" alt="RePlay Logo">
+                        <span>Eco <span>Game</span></span>
+                    </a>
+                </div>
+                <p>Empowering campuses through AI & gamified recycling.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#leaderboard">Leaderboard</a>
+                <a href="#rewards">Rewards</a>
+                <a href="#about">About AI</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 EcoGame project. All Rights Reserved.</p>
+            </div>
+        </div>
+      </footer>
+   <!-- AI Scanner Modal (محاكاة الكاميرا) -->
+    <div id="scannerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>RePlay AI Scanner</h3>
+            <p>Point camera at waste item...</p>
+            <div class="scanner-viewfinder">
+                <div class="scan-line"></div>
+                <div class="detected-box">
+                    <span>Plastic Bottle (98% Match)</span>
+                </div>
+            </div>
+            <div class="scan-result" id="scanResult">
+                🎉 +50 Points Added to your account!
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification (إشعار الجوائز) -->
+    <div id="toast" class="toast">Success! Perk redeemed successfully 🎁</div>
+
+    <!-- ربط ملف الجافاسكربت -->
+   
+  <!-- (Faculty UI Modal) -->
+    <div id="facultyModal" class="faculty-modal">
+        <div class="faculty-modal-box">
+            <span class="close-faculty-btn">&times;</span>
+            <div class="modal-header-info">
+                <h2 id="modalFacultyName">Faculty Name</h2>
+                <span id="modalFacultyTotal" class="total-badge">0 Points</span>
+            </div>
+            <p class="modal-desc">Top Contributing Students Ranked by Points</p>
+            
+            <div class="students-list-wrapper">
+                <table class="students-ui-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Student Name</th>
+                            <th>Points</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentsListBody">
+                      
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <!-- نافذة مهام اللعب (Start Playing Tasks Modal) -->
+    <div id="tasksModal" class="tasks-modal">
+        <div class="tasks-modal-box">
+            <span class="close-tasks-btn">&times;</span>
+            <div class="tasks-header">
+                <h2>Campus Eco Missions</h2>
+                <p>Complete real-world campus tasks to earn bonus points for your faculty.</p>
+            </div>
+
+            <!-- شريط المهام الثلاث (3 Tasks Strip) -->
+            <div class="tasks-strip-list">
+                <!-- المهمة 1 -->
+                <div class="task-strip-item" data-points="150">
+                    <div class="task-strip-info">
+                        <span class="task-badge">Mission #1</span>
+                        <h3>Collect Plastic & Cans in Lecture Hall B</h3>
+                        <p>Gather recyclable bottles and cans from rows & bin area.</p>
+                    </div>
+                    <div class="task-strip-action">
+                        <span class="task-pts">+150 pts</span>
+                        <button type="button" class="btn btn-primary task-complete-btn">Claim</button>
+                    </div>
+                </div>
+
+                <!-- المهمة 2 -->
+                <div class="task-strip-item" data-points="200">
+                    <div class="task-strip-info">
+                        <span class="task-badge">Mission #2</span>
+                        <h3>Clean Up Study Hall 2</h3>
+                        <p>Sort paper waste and clear stray wrappers around tables.</p>
+                    </div>
+                    <div class="task-strip-action">
+                        <span class="task-pts">+200 pts</span>
+                        <button type="button" class="btn btn-primary task-complete-btn">Claim</button>
+                    </div>
+                </div>
+
+                <!-- المهمة 3 -->
+                <div class="task-strip-item" data-points="120">
+                    <div class="task-strip-info">
+                        <span class="task-badge">Mission #3</span>
+                        <h3>Campus Courtyard Bottle Drop</h3>
+                        <p>Scan and drop 5 plastic items into the smart courtyard bin.</p>
+                    </div>
+                    <div class="task-strip-action">
+                        <span class="task-pts">+120 pts</span>
+                        <button type="button" class="btn btn-primary task-complete-btn">Claim</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Log In UI Modal -->
+     <div id="loginModal" class="login-modal">
+        <div class="login-modal-box">
+            <span class="close-login-btn">&times;</span>
+            <h2>Welcome Back</h2>
+            <p class="login-subtitle">Sign in to your EcoGame campus.</p>
+
+            <form id="loginForm" class="login-form">
+                <div class="login-field">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="student@university.edu.eg" required>
+                </div>
+
+                <div class="login-field">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn btn-primary login-submit-btn">Log In</button>
+            </form>
+        </div>
+     </div>
+     <script src="main.js"></script>
+</body>
+</html>
+</body>
+</html>
